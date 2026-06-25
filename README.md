@@ -1,50 +1,208 @@
-# Welcome to your Expo app 👋
+<div align="center">
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=4CAF50&center=true&vCenter=true&width=600&lines=🌱+AgroScanAI;Crop+Disease+Detection+%7C+AI+Powered;Built+with+Groq+%2B+Llama-4+Scout" alt="Typing SVG" />
 
-## Get started
+<br/>
 
-1. Install dependencies
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq_API-FF6B35?style=for-the-badge&logo=artificial-intelligence&logoColor=white)
 
-   ```bash
-   npm install
-   ```
+<br/>
 
-2. Start the app
+> **🤖 AI-powered crop disease detection for farmers & gardeners**  
+> Snap a leaf → Get instant diagnosis → Take action
 
-   ```bash
-   npx expo start
-   ```
+<br/>
 
-In the output, you'll find options to open the app in a
+![GitHub stars](https://img.shields.io/github/stars/kanika29082008-collab/AgroScanAI?style=social)
+![GitHub forks](https://img.shields.io/github/forks/kanika29082008-collab/AgroScanAI?style=social)
+![License](https://img.shields.io/badge/License-MIT-green.svg)
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+</div>
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+---
 
-## Get a fresh project
+## ✨ What is AgroScanAI?
 
-When you're ready, run:
+**AgroScanAI** is a React Native + Expo mobile app that lets farmers and gardeners **photograph a crop leaf** and get back an instant AI diagnosis — disease name, confidence score, severity level, and actionable treatment recommendations.
 
-```bash
-npm run reset-project
+Powered by **Groq API** with the **Llama‑4 Scout** vision model for lightning-fast inference.
+
+---
+
+## 🚀 Features
+
+| Feature | Description |
+|---|---|
+| 📷 **Image Input** | Capture via Camera or pick from Gallery |
+| 🌾 **Crop Selection** | Tomato, Corn, Potato, Wheat, Rice, Soybean |
+| 🤖 **AI Diagnosis** | Groq Llama‑4 Scout vision model |
+| 📊 **Structured Output** | JSON with confidence % & severity level |
+| 💡 **Recommendations** | Treatment & prevention guidance |
+| 📋 **Scan History** | Filter by All / Disease / Healthy |
+| 🌐 **Web Support** | Runs on browser via Expo Web |
+
+---
+
+## 🛠️ Tech Stack
+
+```
+🧠  Groq API           →  Llama-4 Scout (Vision Model)
+📱  React Native       →  Cross-platform mobile
+⚡  Expo               →  Fast dev & deployment
+🔷  TypeScript         →  Type-safe codebase
+🖼️  Expo Image Picker  →  Camera & gallery access
+🎨  @expo/vector-icons →  Icon library
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+---
 
-## Learn more
+## 📂 Project Structure
 
-To learn more about developing your project with Expo, look at the following resources:
+```
+AgroScanAI/
+│
+├── 📁 src/
+│   └── 📁 screens/
+│       └── 📄 ScanScreen.tsx       ← Main scan & analyze screen
+│
+├── 📁 assets/                      ← Images, icons
+├── 📄 App.tsx                      ← Entry point
+├── 📄 package.json
+├── 📄 .env                         ← API keys (not committed)
+└── 📄 README.md
+```
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+---
 
-## Join the community
+## ⚙️ Installation & Setup
 
-Join our community of developers creating universal apps.
+### 1️⃣ Clone the repo
+```bash
+git clone https://github.com/kanika29082008-collab/AgroScanAI.git
+cd AgroScanAI
+```
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+### 2️⃣ Install dependencies
+```bash
+npm install
+```
+
+### 3️⃣ Add your API key
+Create a `.env` file in the root:
+```env
+GROQ_KEY=your_groq_api_key_here
+```
+
+### 4️⃣ Start the app
+```bash
+npx expo start
+```
+
+> 📱 Open **Expo Go** on your phone → Scan the QR code → Done!
+
+---
+
+## 📊 Sample AI Output
+
+```json
+{
+  "disease": "Healthy",
+  "confidence": 95,
+  "severity": "None",
+  "recommendations": [
+    "Monitor regularly for early pest signs",
+    "Maintain optimal watering schedule",
+    "Ensure adequate sunlight exposure"
+  ]
+}
+```
+
+---
+
+## 📸 App Screenshots
+
+<div align="center">
+
+### 📱 Mobile App
+
+| 🌱 Splash Screen | 📷 Scan Crop | ✅ Analysis Result |
+|:---:|:---:|:---:|
+| <img src="assets/screenshots/splash.png" width="180"/> | <img src="assets/screenshots/scan.png" width="180"/> | <img src="assets/screenshots/analysis.png" width="180"/> |
+| App launch & branding | Upload leaf + select crop | AI diagnosis with confidence % |
+
+<br/>
+
+| 📋 History — All | 🔴 History — Diseased | 🟢 History — Healthy |
+|:---:|:---:|:---:|
+| <img src="assets/screenshots/history_all.png" width="180"/> | <img src="assets/screenshots/history_disease.png" width="180"/> | <img src="assets/screenshots/history_healthy.png" width="180"/> |
+| All 5 scans listed | Filtered: diseased crops | Filtered: healthy crops |
+
+</div>
+
+<br/>
+
+<div align="center">
+
+### 🌐 Web Version
+
+| 💻 Web App (localhost:8081) |
+|:---:|
+| <img src="assets/screenshots/web.png" width="600"/> |
+| Full web support via Expo Web — same features, bigger screen |
+
+</div>
+
+> 💡 **To add screenshots:** Create `assets/screenshots/` folder in your repo and add these files:
+> `splash.png` · `scan.png` · `analysis.png` · `history_all.png` · `history_disease.png` · `history_healthy.png` · `web.png`
+
+---
+
+## 🛣️ Roadmap
+
+- [x] 🌾 Basic crop disease detection
+- [x] 📷 Camera + gallery support
+- [x] 📊 Structured JSON output
+- [x] 📋 Scan history with filters
+- [x] 🌐 Web deployment support
+- [ ] 🔍 More crops (Cotton, Sugarcane, Mango)
+- [ ] 🌐 Multi‑language support (Hindi, English)
+- [ ] ☁️ Cloud storage for analysis history
+- [ ] 📈 Dashboard with disease trend analytics
+
+---
+
+## 👩‍💻 Author
+
+<div align="center">
+
+**Kanika Verma**
+
+B.Tech Computer Science Engineering  
+@ JECRC University, Jaipur
+
+*Passionate about AI · NLP · Mobile App Development*
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kanika-verma-a00527312/)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kanika29082008-collab)
+
+</div>
+
+---
+
+## 📜 License
+
+```
+MIT License — Free to use, modify, and distribute with attribution.
+```
+
+---
+
+<div align="center">
+
+Made with 💚 by Kanika Verma  
+*If this helped you, drop a ⭐ on the repo!*
+
+</div>
